@@ -2,7 +2,7 @@
 
 <h1>I'm Amal NS</h1>
 
-<p> I am a Backend Developer</p>
+<p> I am a Software Engineer</p>
 
 <p>Passionate about building efficient, scalable, and reliable backend applications.</p>
 
@@ -48,7 +48,6 @@
 <p align="left">
     <img src="./icons/HTML.svg" height="36" width="36" />
     <img src="./icons/CSS.svg" height="36" width="36" />
-    <img src="./icons/React-Dark.svg" height="36" width="36" />
 </p>
 
 ---
